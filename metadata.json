@@ -1,0 +1,8 @@
+{
+  "name": "Megan my AIGF",
+  "description": "An intimate, real-time voice conversation experience.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
